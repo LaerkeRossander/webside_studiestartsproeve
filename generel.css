@@ -1,0 +1,169 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+p {
+  font-size: 1.2rem;
+  margin-block: 0.8rem;
+  margin-bottom: 40px;
+}
+main {
+  padding: 10px;
+  background-color: rgb(242, 199, 255);
+}
+@font-face {
+  font-family: "montserratthin";
+  src: url("./fonts/montserrat-variablefont_wght-webfont.woff") format("woff"),
+    url("./fonts/montserrat-variablefont_wght-webfont.woff2") format("woff2");
+
+  font-weight: normal;
+  font-style: normal;
+}
+h1 {
+  font-family: "montserratthin";
+  font-weight: 900;
+  background-color: rgb(235, 214, 255);
+  background: linear-gradient(rgb(255, 253, 188), rgb(235, 214, 255));
+  padding: 10px;
+  border-radius: 100px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.ledger-regular {
+  font-family: "Ledger", serif;
+  font-weight: 200;
+}
+
+p {
+  font-family: "ledger";
+  font-weight: 10;
+}
+
+.lora-uniquifier {
+  font-family: "Lora", serif;
+}
+
+h2 {
+  font-family: "lora";
+  background-color: rgb(235, 214, 255);
+  background: linear-gradient(rgb(255, 253, 188), rgb(235, 214, 255));
+  font-weight: 500;
+  border-radius: 100px;
+  padding-left: 5px;
+}
+
+h3 {
+  font-family: "lora";
+}
+
+a {
+  font-family: "lora";
+}
+
+footer {
+  font-family: ledger;
+}
+
+.specifikationer {
+  font-family: "ledger";
+  font-size: 1.2rem;
+  padding-left: 10%;
+}
+
+.knap {
+  color: #5c00a8;
+  background-color: #fffdc5;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 100px;
+  box-shadow: 0 10px 10px rgba(76, 75, 76, 0.1);
+  transition: color 0.3s;
+  border-style: solid;
+}
+
+.knap:hover {
+  background-color: #fffdc5;
+  color: rgb(165, 69, 255);
+}
+
+dt {
+  border-style: double;
+  font-weight: 700;
+  padding-left: 2px;
+  font-family: "ledger";
+  background-color: #fffdc5;
+}
+
+dd {
+  border-style: none double double double;
+  box-shadow: 0 10px 10px rgba(76, 75, 76, 0.1);
+  padding-left: 2px;
+  font-family: "ledger";
+  background-color: #fffee8;
+}
+
+/*****************menu***********/
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  padding: 20px;
+  background-color: rgb(255, 255, 211);
+  box-shadow: 5px 10px 10px rgba(76, 75, 75, 0.1);
+}
+
+.logo img {
+  width: 60px;
+  height: 60px;
+  box-shadow: 5px 10px 10px rgba(76, 75, 75, 0.1);
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin-left: 20px;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #5c00a8;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+  background-color: rgb(235, 214, 255);
+  border-radius: 100px;
+  border-style: solid;
+  box-shadow: 0 10px 10px rgba(76, 75, 75, 0.1);
+  cursor: pointer;
+}
+
+.menu a:hover {
+  color: rgb(165, 69, 255);
+}
+
+footer {
+  padding: 10px;
+}
